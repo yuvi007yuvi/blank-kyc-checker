@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>W1T3.kml</name>
+	<Schema name="ward_1_route" id="ward_1_route">
+		<SimpleField type="float" name="id"></SimpleField>
+		<SimpleField type="string" name="STATUS"></SimpleField>
+	</Schema>
+	<StyleMap id="m_ylw-pushpin">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#s_ylw-pushpin</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#s_ylw-pushpin_hl</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="s_ylw-pushpin">
+		<IconStyle>
+			<scale>1.1</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ffff0000</color>
+			<width>4</width>
+		</LineStyle>
+	</Style>
+	<Style id="s_ylw-pushpin_hl">
+		<IconStyle>
+			<scale>1.3</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+			</Icon>
+			<hotSpot x="20" y="2" xunits="pixels" yunits="pixels"/>
+		</IconStyle>
+		<LineStyle>
+			<color>ffff0000</color>
+			<width>4</width>
+		</LineStyle>
+	</Style>
+	<Placemark id="ward_1_route.3">
+		<name>W1T3</name>
+		<styleUrl>#m_ylw-pushpin</styleUrl>
+		<ExtendedData>
+			<SchemaData schemaUrl="#ward_1_route">
+				<SimpleData name="id">5</SimpleData>
+				<SimpleData name="STATUS">W1T3</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<MultiGeometry>
+			<LineString>
+				<coordinates>
+					77.679942829526,27.4559518130556,0 77.67986341782181,27.4564406362124,0 77.680846946484,27.4568124006349,0 77.6798593001779,27.4564353420988,0 77.67981577079939,27.4564541656139,0 77.6797904767008,27.4568815182292,0 77.6798151825643,27.4564556362009,0 77.6794716534144,27.4564297538677,0 77.6791093007494,27.4564426950343,0 77.67905753608299,27.4568944593958,0 77.6791134183935,27.4564435773867,0 77.6784145953968,27.4565659302346,0 77.6787769480617,27.4565047538106,0 77.6790287125757,27.4561541658425,0 77.6790110655303,27.4556247544814,0 77.6788669479931,27.4556118133147,0 77.6790151831743,27.455625930951,0 77.6791493007191,27.4555365192545,0 77.67910459487079,27.455275342983,0 77.67900341847729,27.4552729900436,0 77.679099888992,27.4552741665133,0 77.67908459488601,27.4547506375005,0 77.6789928302501,27.4547459316218,0 77.678974006735,27.4546212258345,0 77.67856224234301,27.4546376964102,0 77.6784951835706,27.4545447553045,0 77.6781963602689,27.45459063762249,0 77.6781951837992,27.4547165198795,0 77.6781245956178,27.4547176963492,0 77.6783269484047,27.4547894610004,0 77.67834930132879,27.455214166559,0 77.6784681247677,27.4556024015572,0 77.6784751835858,27.4556894603144,0 77.6784681247677,27.4555988721481,0 77.6783434189804,27.4552200489075,0 77.67832224252599,27.4547906374701,0 77.6781245956178,27.4547165198795,0 77.6781187132693,27.4550965195899,0 77.6781316544359,27.4547200492886,0 77.67747989022681,27.4547047551826,0 77.6775175372569,27.4554306369822,0 77.6774940078631,27.4556471074055,0 77.6774610667117,27.455938871889,0 77.67764459598359,27.4564400479776,0 77.6777010665288,27.4566000478556,0 77.677791654695,27.4565824008102,0 
+				</coordinates>
+			</LineString>
+		</MultiGeometry>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Placemark>
+</Document>
+</kml>

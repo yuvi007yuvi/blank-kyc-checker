@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>W2T2.kml</name>
+	<Schema name="ward_2_route" id="ward_2_route">
+		<SimpleField type="float" name="id"></SimpleField>
+		<SimpleField type="string" name="status"></SimpleField>
+	</Schema>
+	<Placemark id="ward_2_route.4">
+		<Style>
+			<LineStyle>
+				<color>ff0000ff</color>
+			</LineStyle>
+			<PolyStyle>
+				<fill>0</fill>
+			</PolyStyle>
+		</Style>
+		<ExtendedData>
+			<SchemaData schemaUrl="#ward_2_route">
+				<SimpleData name="id">4</SimpleData>
+				<SimpleData name="status">W2MR2</SimpleData>
+			</SchemaData>
+		</ExtendedData>
+		<MultiGeometry>
+			<LineString>
+				<coordinates>
+					77.7132899166713,27.5130911044637,0 77.7131110096239,27.513317674828,0 77.7121904146578,27.5145270576734,0 77.71239541791159,27.5146372145975,0 77.7133169899562,27.5134500451531,0 77.7135748011984,27.5132106076961,0 77.7133169899562,27.5134500451531,0 77.7131110096239,27.513317674828,0 77.7121904146578,27.5145270576734,0 77.7126100337603,27.5147158787376,0 77.71289633598521,27.5148577786049,0 77.7130238615721,27.5148927320846,0 77.7135552432884,27.5142267213951,0 77.7130238615721,27.5148927320846,0 77.7133084702434,27.5150121460276,0 77.7135063508032,27.5151269580809,0 77.7143141922655,27.5141537325477,0 77.7135063508032,27.5151269580809,0 77.71360844073089,27.5151771258232,0 77.7136046612585,27.515177651642,0 
+				</coordinates>
+			</LineString>
+		</MultiGeometry>
+		<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.6.10441"></atom:link>
+	</Placemark>
+</Document>
+</kml>

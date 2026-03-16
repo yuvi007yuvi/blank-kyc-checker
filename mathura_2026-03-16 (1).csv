@@ -1,0 +1,211 @@
+Ward Area,Route ID
+01-Birjapur,W1R1
+01-Birjapur,W1R2
+01-Birjapur,W1R3
+01-Birjapur,W1R4
+01-Birjapur,W1T1
+01-Birjapur,W1T2
+01-Birjapur,W1T3
+02-Ambedkar Nagar,W2R1
+02-Ambedkar Nagar,W2R2
+02-Ambedkar Nagar,W2R3_C
+02-Ambedkar Nagar,W2T1
+02-Ambedkar Nagar,W2T2
+02-Ambedkar Nagar,W2T3
+02-Ambedkar Nagar,W2T4
+03-Girdharpur,W3R1
+03-Girdharpur,W3R2
+03-Girdharpur,W3R3
+03-Girdharpur,W3R4
+04-Ishapur Yamunapar,W4R1
+04-Ishapur Yamunapar,W4R2
+05-Bharatpur Gate,W5MR1
+05-Bharatpur Gate,W5R1
+05-Bharatpur Gate,W5R2
+06-Aduki,W6R1
+06-Aduki,W6R2
+06-Aduki,W6R3
+06-Aduki,W6R4
+06-Aduki,W6R5
+07-Lohvan,W7R1
+07-Lohvan,W7R2
+07-Lohvan,W7R3
+07-Lohvan,W7R4
+08-Atas,W8R1
+08-Atas,W8R2
+09-Gandhi Nagar,W9R1
+10-Aurangabad First,W10R1
+10-Aurangabad First,W10R2
+11-Tarsi,W11R1
+12-Radhe Shyam Colony,W12ER3
+12-Radhe Shyam Colony,W12MR1
+12-Radhe Shyam Colony,W12R1
+12-Radhe Shyam Colony,W12R2
+13-Sunrakh,W13R1
+13-Sunrakh,W13R3
+14-Lakshmi Nagar Yamunapar,W14R1
+14-Lakshmi Nagar Yamunapar,W14R2
+15-Maholi First,W15R1
+15-Maholi First,W15R2
+16-Bakalpur,W16R1
+16-Bakalpur,W16R2
+16-Bakalpur,W16R3
+16-Bakalpur,W16R4
+17-Bairaagpura,W17R1
+18-General ganj,W18R1
+18-General ganj,W18R2
+18-General ganj,W18R3
+19-Ramnagar Yamunapar,W19R1
+19-Ramnagar Yamunapar,W19R2
+19-Ramnagar Yamunapar,W19R3
+19-Ramnagar Yamunapar,W19R4
+20-Krishna Nagar First,W20R1
+20-Krishna Nagar First,W20R2
+21-Chaitanya Bihar,W21R1
+21-Chaitanya Bihar,W21R2
+21-Chaitanya Bihar,W21R3
+21-Chaitanya Bihar,W21R4
+21-Chaitanya Bihar,W21R5
+21-Chaitanya Bihar,W21R6(C)
+22-Badhri Nagar,W22R1
+22-Badhri Nagar,W22R2
+23-Aheer Pada,W23R1
+23-Aheer Pada,W23R2
+24-Sarai Azamabad,W24MR1
+24-Sarai Azamabad,W24R1
+24-Sarai Azamabad,W24R2
+24-Sarai Azamabad,W24R3
+24-Sarai Azamabad,W24R4(C)
+24-Sarai Azamabad,W24R5
+25-Chharaura,W25R1
+25-Chharaura,W25R2
+26-Naya Nagla,W26R1
+26-Naya Nagla,W26R2
+27-Baad,W27R1
+27-Baad,W27R2
+27-Baad,W27R3
+27-Baad,W27R4
+27-Baad,W27R5
+28-Aurangabad Second,W28R1
+28-Aurangabad Second,W28R2
+29-Koyla Alipur,W29R1
+30-Krishna Nagar Second,W30R1
+30-Krishna Nagar Second,W30R2
+31-Navneet Nagar,W31R1
+31-Navneet Nagar,W31R2
+31-Navneet Nagar,W31R3
+32-Ranchibagar,W32R1
+32-Ranchibagar,W32R2
+32-Ranchibagar,W32R3
+32-Ranchibagar,W32R4
+33-Palikhera,W33R1
+33-Palikhera,W33R2
+33-Palikhera,W33R3
+33-Palikhera,W33R4
+34-Radhaniwas,W34R1
+34-Radhaniwas,W34R2
+34-Radhaniwas,W34R3
+34-Radhaniwas,W34WBR1
+35-Bankhandi,W35MR1
+35-Bankhandi,W35R1
+35-Bankhandi,W35R2
+36-Jaisingh Pura,W36R1
+36-Jaisingh Pura,W36R2
+36-Jaisingh Pura,W36R3
+37-Baldevpuri,W37R1
+37-Baldevpuri,W37R2
+38-Civil Lines,W38R1
+38-Civil Lines,W38R2
+38-Civil Lines,W38R3
+39-Mahavidhya Colony,W39R1
+39-Mahavidhya Colony,W39R2
+39-Mahavidhya Colony,W39R3
+40-Rajkumar,W40R1
+40-Rajkumar,W40R2
+41-Dhaulipiau,W41MR1
+41-Dhaulipiau,W41R1
+41-Dhaulipiau,W41R2
+41-Dhaulipiau,W41R3
+42-Manoharpur,W42R1
+42-Manoharpur,W42R2
+43-Ganeshra,W43R1
+43-Ganeshra,W43R2
+43-Ganeshra,W43R3
+43-Ganeshra,W43R4
+43-Ganeshra,W43R5
+43-Ganeshra,W43R6
+44-Radhika Bihar,W44R1
+44-Radhika Bihar,W44R2
+44-Radhika Bihar,W44R3
+45-Birla Mandir,W45R1
+45-Birla Mandir,W45R2
+45-Birla Mandir,W45R3
+46-Radha Nagar,W46R1
+47-Dwarkapuri,W47R1
+47-Dwarkapuri,W47R2
+47-Dwarkapuri,W47R3
+48-Satoha Asangpur,W48R1
+48-Satoha Asangpur,W48R2
+49-Daimpiriyal Nagar,W49R1
+49-Daimpiriyal Nagar,W49R2
+49-Daimpiriyal Nagar,W49R3
+49-Daimpiriyal Nagar,W49R4
+50-Patharpura,W50ER2
+50-Patharpura,W50R1
+51-Gaushala Nagar,W51ER5
+51-Gaushala Nagar,W51R1
+51-Gaushala Nagar,W51R2
+51-Gaushala Nagar,W51R3
+52-Chandrapuri,W52R1
+52-Chandrapuri,W52R2
+52-Chandrapuri,W52R3
+53-Krishna Puri,W53MR1
+53-Krishna Puri,W53R1
+54-Pratap Nagar,W54R1
+54-Pratap Nagar,W54R2
+54-Pratap Nagar,W54R3
+55-Govind Nagar,W55R1
+55-Govind Nagar,W55R2
+55-Govind Nagar,W55R3
+56-Mandi Randas,W56R1
+56-Mandi Randas,W56R2
+56-Mandi Randas,W56R3
+56-Mandi Randas,W56R4
+56-Mandi Randas,W56R5
+56-Mandi Randas,W56WBR1
+56-Mandi Randas,W56WBR2
+56-Mandi Randas,W56WBR3
+57-Balajipuram,W57R1
+57-Balajipuram,W57R2
+57-Balajipuram,W57R3
+57-Balajipuram,W57R4
+58-Gau Ghat,W58R1
+58-Gau Ghat,W58R2
+59-Maholi Second,W59R1
+59-Maholi Second,W59R2
+60-Jagannath Puri,W60R1
+60-Jagannath Puri,W60R2
+61-Chaubia Para,W61R1_C
+61-Chaubia Para,W61WR1
+61-Chaubia Para,W61WR2
+62-Mathura Darwaza,W62R1
+63-Maliyaan Sadar,W63R1
+63-Maliyaan Sadar,W63R2
+64-Ghati Bahalray,W64R1
+64-Ghati Bahalray,W64R2
+65-Holi Gali,W65R1
+65-Holi Gali,W65R2
+65-Holi Gali,W65R3
+65-Holi Gali,W65R4
+65-Holi Gali,W65R5
+66-Keshighat,W66R1
+66-Keshighat,W66WBR1
+67-Kemar Van,W67R1
+67-Kemar Van,W67R2
+67-Kemar Van,W67R3
+67-Kemar Van,W67R4
+68-Shanti Nagar,W68R1
+69-Ratan Chhatri,W69R1
+69-Ratan Chhatri,W69R2
+69-Ratan Chhatri,W69R3
+70-Biharipur,W70R1
