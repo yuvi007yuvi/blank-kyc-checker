@@ -84,17 +84,38 @@ function App() {
     mapRef.current = map;
 
     map.on('load', async () => {
-      // Load Custom Marker Icons first
-      try {
-        const [redRes, greenRes] = await Promise.all([
-          map.loadImage('/marker-red.svg'),
-          map.loadImage('/marker-green.svg')
-        ]);
-        if (redRes) map.addImage('marker-red', redRes.data);
-        if (greenRes) map.addImage('marker-green', greenRes.data);
-      } catch (err) {
-        console.error('Error loading markers:', err);
-      }
+      // 1. Bulletproof SVG Marker Loading
+      const loadMarker = async (id: string, url: string) => {
+        try {
+          const img = new Image();
+          img.src = url;
+          await new Promise((resolve) => {
+            img.onload = resolve;
+            img.onerror = resolve;
+          });
+          
+          if (img.width > 0) {
+            const canvas = document.createElement('canvas');
+            canvas.width = 40; // Slightly larger for clarity
+            canvas.height = 40;
+            const ctx = canvas.getContext('2d');
+            if (ctx) {
+              ctx.drawImage(img, 0, 0, 40, 40);
+              const imageData = ctx.getImageData(0, 0, 40, 40);
+              if (!map.hasImage(id)) {
+                map.addImage(id, imageData, { pixelRatio: 1 });
+              }
+            }
+          }
+        } catch (err) {
+          console.error(`Failed to load marker ${id}:`, err);
+        }
+      };
+
+      await Promise.all([
+        loadMarker('marker-red', '/marker-red.svg'),
+        loadMarker('marker-green', '/marker-green.svg')
+      ]);
 
       map.addSource('pois', {
         type: 'geojson',
@@ -103,7 +124,7 @@ function App() {
           features: []
         },
         cluster: true,
-        clusterMaxZoom: 16,
+        clusterMaxZoom: 13, // Break into pins earlier (Zoom 14+)
         clusterRadius: 40
       });
 
@@ -234,7 +255,8 @@ function App() {
             'marker-red',
             'marker-green'
           ],
-          'icon-size': 0.7,
+          'icon-size': 0.8,
+          'icon-anchor': 'bottom',
           'icon-allow-overlap': true,
           'icon-ignore-placement': true,
           'visibility': showPOIs ? 'visible' : 'none'
@@ -329,20 +351,24 @@ function App() {
     // We now handle visibility via MapLibre layout properties instead of empty data
     // to allow stats to remain visible even when layers are hidden.
 
-    const features: Feature<Point>[] = filteredPoints.map((p: any) => ({
-      type: 'Feature',
-      geometry: {
-        type: 'Point',
-        coordinates: [p[1], p[0]]
-      },
-      properties: {
-        ward: data.dictionaries.wards[p[2]],
-        route: data.dictionaries.routes[p[3]],
-        type: data.dictionaries.types[p[4]],
-        name: p[5],
-        isBlank: p[6] === 1 || data.dictionaries.routes[p[3]] === ''
-      }
-    }));
+    const features: Feature<Point>[] = filteredPoints.map((p: any) => {
+      const isRecordBlank = p[6] === 1 || data.dictionaries.routes[p[3]] === '';
+      return {
+        type: 'Feature',
+        geometry: {
+          type: 'Point',
+          coordinates: [p[1], p[0]]
+        },
+        properties: {
+          ward: data.dictionaries.wards[p[2]],
+          route: data.dictionaries.routes[p[3]],
+          type: data.dictionaries.types[p[4]],
+          name: p[5],
+          isBlank: isRecordBlank,
+          icon: isRecordBlank ? 'marker-red' : 'marker-green'
+        }
+      };
+    });
 
     const blankCount = features.filter(f => f.properties?.isBlank).length;
 
@@ -355,15 +381,18 @@ function App() {
       setViewStats({ totalPoints: data.points.length, visiblePoints: features.length, blankPoints: blankCount });
     }
 
-    // Toggle POI Layer Visibility
-    if (map.getLayer('unclustered-point')) {
-      map.setLayoutProperty('unclustered-point', 'visibility', showPOIs ? 'visible' : 'none');
-    }
-    if (map.getLayer('clusters')) {
-      map.setLayoutProperty('clusters', 'visibility', showPOIs ? 'visible' : 'none');
-    }
-    if (map.getLayer('cluster-count')) {
-      map.setLayoutProperty('cluster-count', 'visibility', showPOIs ? 'visible' : 'none');
+    // Direct Visibility Control
+    const poiLayers = ['unclustered-point', 'unclustered-point-dot', 'clusters', 'cluster-count'];
+    poiLayers.forEach(layerId => {
+      if (map.getLayer(layerId)) {
+        map.setLayoutProperty(layerId, 'visibility', showPOIs ? 'visible' : 'none');
+      }
+    });
+
+    const sourceObj = map.getSource('pois') as any;
+    if (sourceObj && sourceObj.clusterMaxZoom !== 14) {
+       // Optional: We can't change cluster settings on the fly easily without re-adding source, 
+       // but we ensure the visibility logic above captures everything.
     }
 
     // Filter Routes Layer independently
